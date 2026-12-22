@@ -57,9 +57,31 @@ const t = useTranslations(lang);
       <div class="bio-ecosystem-title">{t("bio.ecosystem.title")}</div>
 
       <div class="bio-apps-grid">
+        <!-- Studio -->
+        <a
+          href="https://gadmin.app/#studio"
+          target="_blank"
+          rel="noopener"
+          class="bio-app-mini studio"
+        >
+          <svg class="bio-app-mini-ext" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+          </svg>
+          <div class="bio-app-mini-header">
+            <div class="bio-app-mini-icon">
+              <img src={logoLight.src} alt="Gadmin Studio" />
+            </div>
+            <div class="bio-app-mini-meta">
+              <div class="bio-app-mini-name">{t("bio.studio.name")}</div>
+              <div class="bio-app-mini-badge">{t("bio.studio.badge")}</div>
+            </div>
+          </div>
+          <p class="bio-app-mini-desc">{t("bio.studio.tagline")}</p>
+        </a>
+
         <!-- Sell -->
         <a
-          href="https://gadmin.app"
+          href="https://gadmin.app/#sell"
           target="_blank"
           rel="noopener"
           class="bio-app-mini sell"
@@ -81,7 +103,7 @@ const t = useTranslations(lang);
 
         <!-- Conty -->
         <a
-          href="https://gadmin.app"
+          href="https://gadmin.app/#conty"
           target="_blank"
           rel="noopener"
           class="bio-app-mini conty"
@@ -109,9 +131,35 @@ const t = useTranslations(lang);
 
     <!-- Bio Links List -->
     <div class="bio-links-list animate-up delay-2">
+      <!-- Studio -->
+      <a
+        href="https://gadmin.app/#studio"
+        target="_blank"
+        rel="noopener"
+        class="bio-link-btn primary-studio"
+      >
+        <div class="bio-link-btn-icon">
+          <img src={logoLight.src} alt="Gadmin Studio" />
+        </div>
+        <span>{t("bio.links.studio")}</span>
+        <svg
+          class="bio-link-btn-arrow"
+          xmlns="http://www.w3.org/2000/svg"
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          ><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg
+        >
+      </a>
+
       <!-- Sell -->
       <a
-        href="https://gadmin.app"
+        href="https://gadmin.app/#sell"
         target="_blank"
         rel="noopener"
         class="bio-link-btn primary-sell"
@@ -137,7 +185,7 @@ const t = useTranslations(lang);
 
       <!-- Conty -->
       <a
-        href="https://gadmin.app"
+        href="https://gadmin.app/#conty"
         target="_blank"
         rel="noopener"
         class="bio-link-btn primary-conty"
@@ -258,32 +306,6 @@ const t = useTranslations(lang);
           >
         </div>
         <span>{t("bio.links.tiktok")}</span>
-        <svg
-          class="bio-link-btn-arrow"
-          xmlns="http://www.w3.org/2000/svg"
-          width="16"
-          height="16"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2.5"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          ><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg
-        >
-      </a>
-
-      <!-- Instagram de Sell -->
-      <a
-        href="https://www.instagram.com/gadminsell"
-        target="_blank"
-        rel="noopener"
-        class="bio-link-btn instagram-btn instagram-sell"
-      >
-        <div class="bio-link-btn-icon">
-          <img src={sellLogo.src} alt="Gadmin Sell" />
-        </div>
-        <span>{t("bio.links.instagramSell")}</span>
         <svg
           class="bio-link-btn-arrow"
           xmlns="http://www.w3.org/2000/svg"
